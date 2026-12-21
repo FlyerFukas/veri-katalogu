@@ -31,7 +31,7 @@ h1{font-size:40px;line-height:1.25;text-wrap:balance}h2{font-size:26px;line-heig
 .uygun{--s2:var(--uygun)}.kosullu{--s2:var(--kosullu)}.belirsiz{--s2:var(--belirsiz)}.yasak{--s2:var(--yasak)}.sayi{font-variant-numeric:tabular-nums}
 
 /* Ana sayfa */
-.alt{display:none}[data-sayfa=ana] .alt{display:block;padding-bottom:8px}.ust nav .alt a{padding:3px 20px 3px 38px;font-size:14px}.ust nav .alt .m3{padding-left:52px;font-size:13px}
+.ust nav{display:flex;flex-direction:column}.alt{display:none}[data-sayfa=ana] .alt{display:block;order:9;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--c)}.ust nav .alt a{padding:3px 20px 3px 24px;font-size:14px}.ust nav .alt .m3{padding-left:38px;font-size:13px}
 [data-sayfa=ana] main{max-width:960px}.anasayfa :is(h1,h2,h3){scroll-margin-top:18px}.anasayfa :is(h1,h2,h3):focus{outline:0}
 .anasayfa h2{font-size:32px;margin-top:64px}.anasayfa h3{font-size:22px;margin-top:38px}.anasayfa :is(p,ol){margin:14px 0;max-width:76ch}.anasayfa ol{padding-left:26px}.anasayfa li{margin:5px 0}
 .kap{overflow-x:auto;margin:14px 0}.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.anasayfa td:first-child{min-width:150px}
@@ -91,7 +91,7 @@ td small{display:block;color:var(--s);font-size:13.5px}td.anlam{min-width:220px}
 
 @media (max-width:1000px){
   body{display:block}.ust{position:static;height:auto;border-right:0;border-bottom:1px solid var(--c);padding:18px 0}.marka{padding-bottom:4px}
-  .ust nav{display:flex;flex-wrap:wrap;padding:0 14px}.ust nav a{padding:10px}.tema{margin-top:8px}[data-sayfa=ana] .alt{display:flex;flex-wrap:wrap;order:9;width:100%;padding:0;border-top:1px solid var(--c)}.ust nav .alt a{padding:8px 10px}.ust nav .alt .m3{display:none}.anasayfa h2{font-size:27px;margin-top:50px}
+  .ust nav{display:flex;flex-direction:row;flex-wrap:wrap;padding:0 14px}.ust nav a{padding:10px}.tema{margin-top:8px}[data-sayfa=ana] .alt{display:flex;flex-wrap:wrap;order:9;width:100%;padding:0;border-top:1px solid var(--c)}.ust nav .alt a{padding:8px 10px}.ust nav .alt .m3{display:none}.anasayfa h2{font-size:27px;margin-top:50px}
   main{padding:26px 18px 70px}[data-sayfa=akis] main{padding-inline:18px}h1{font-size:33px}h2{font-size:23px;margin-top:42px}
   .masa{display:block;margin:-26px -18px -70px;min-height:0}.yan{position:static;height:auto;border:0}.liste{overflow:visible}
   .masa.acik .yan{display:none}.masa:not(.acik) .kunye{display:none}.kunye{padding:16px 18px 70px}
