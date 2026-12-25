@@ -1,0 +1,1 @@
+VERI("y/DJI/orman.kalan",{"2021":[null,null,100,null,null,null,null,null,null,null,null],"2022":[null,null,100,null,null,null,null,null,null,null,null],"2023":[null,null,100,null,null,null,null,null,null,null,null],"2024":[null,null,100,null,null,null,null,null,null,null,null]});
