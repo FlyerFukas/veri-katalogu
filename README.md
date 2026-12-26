@@ -1,9 +1,11 @@
-# Veri kataloğu
+# Kağıttaki Orman, Uydudaki Orman
 
-İklim projesi (Kağıttaki Orman) ve Storevoy'un elindeki verilerin künyeleri: ne var, nereden geldi, neye uygun, hangi koşulla kullanılır.
+Orman ve iklim haritası, endeks hesaplayıcı ve veri kataloğu.
 
-Sayfa: https://flyerfukas.github.io/veri-katalogu/
+- Harita: https://flyerfukas.github.io/veri-katalogu/harita/
+- Harita, İngilizce: https://flyerfukas.github.io/veri-katalogu/harita/en/
+- Veri kataloğu: https://flyerfukas.github.io/veri-katalogu/
 
-Arama ve akış haritası: https://flyerfukas.github.io/veri-katalogu/#/veri
+Bu depoda sitenin hazır dosyaları duruyor: iki sayfa ve haritanın okuduğu veri (`harita/veri`). Dosyaları program üretir, elle düzenlenmez. `harita/veri/ay` klasörünü aylık iş yeniler.
 
-Bu depo yalnız katalog sayfasını içerir; verinin kendisi burada yok. Sayfa künyelerden otomatik üretilir, elle düzenlenmez.
+Haritadaki veriler birçok kurumdan geliyor ve her birinin kendi kuralı var. Kaynakları ve kuralları katalogda okuyabilirsin.
